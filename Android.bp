@@ -6600,7 +6600,7 @@ cc_prebuilt_library_shared {
                 "libhardware",
                 "libqdMetaData",
                 "libsync",
-                "libgrallocutils",
+                "libgralloc1_shim",
                 "libc++",
                 "libc",
                 "libm",
@@ -6609,7 +6609,6 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "32",
-    check_elf_files: false,
     prefer: true,
     soc_specific: true,
 }
