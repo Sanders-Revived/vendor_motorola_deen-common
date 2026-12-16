@@ -286,3 +286,6 @@ PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint@2.1-service-ets \
     mm-qcamera-app \
     mm-qcamera-daemon
+
+PRODUCT_PACKAGES += \
+    rmt_storage
