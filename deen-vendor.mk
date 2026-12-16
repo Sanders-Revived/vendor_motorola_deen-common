@@ -292,3 +292,19 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     libgralloc1
+
+PRODUCT_COPY_FILES += \
+    vendor/motorola/deen/proprietary/vendor/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc \
+    vendor/motorola/deen/proprietary/vendor/etc/init/android.hardware.keymaster@3.0-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.keymaster@3.0-service-qti.rc
+
+PRODUCT_PACKAGES += \
+    android.hardware.gatekeeper@1.0-impl-qti \
+    android.hardware.keymaster@3.0-impl-qti \
+    gatekeeper.msm8953 \
+    libkeymasterdeviceutils \
+    libkeymasterprovision \
+    libkeymasterutils \
+    libqtikeymaster4 \
+    android.hardware.gatekeeper@1.0-service-qti \
+    android.hardware.keymaster@3.0-service-qti \
+    android.hardware.keymaster@4.0-service-qti
