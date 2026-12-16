@@ -289,3 +289,6 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     rmt_storage
+
+PRODUCT_PACKAGES += \
+    libgralloc1

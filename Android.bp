@@ -426,7 +426,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "both",
+    compile_multilib: "32",
     prefer: true,
     soc_specific: true,
 }
@@ -453,7 +453,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "both",
+    compile_multilib: "32",
     prefer: true,
     soc_specific: true,
 }
@@ -600,7 +600,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "both",
+    compile_multilib: "32",
     prefer: true,
     soc_specific: true,
 }
@@ -626,7 +626,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "both",
+    compile_multilib: "32",
     prefer: true,
     soc_specific: true,
 }
@@ -657,7 +657,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "both",
+    compile_multilib: "32",
     prefer: true,
     soc_specific: true,
 }
@@ -6720,6 +6720,38 @@ cc_prebuilt_binary {
     strip: {
         none: true,
     },
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libgralloc1",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libgralloc1.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libhardware",
+                "libqdMetaData",
+                "libsync",
+                "libgrallocutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    check_elf_files: false,
     prefer: true,
     soc_specific: true,
 }
