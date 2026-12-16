@@ -49,14 +49,9 @@ PRODUCT_PACKAGES += \
     libmmcamera_tintless_bg_pca_algo \
     liboptizoom \
     libseemore \
-    libsensor1 \
-    libsensor_reg \
     libsensorndkbridge \
     libubifocus \
     libvideoutils \
-    sensor_calibrate \
-    sensors.rp \
-    sensors.ssc \
     vendor.egistec.hardware.fingerprint@2.0 \
     vendor.qti.hardware.fingerprint@1.0 \
     libDepthBokehEffect \
