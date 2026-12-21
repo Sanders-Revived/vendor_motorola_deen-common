@@ -6753,6 +6753,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libcutils",
                 "android.hardware.keymaster@3.0",
+                "libkeymasterdeviceutils",
                 "libc++",
                 "libc",
                 "libm",
